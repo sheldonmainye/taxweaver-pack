@@ -1,0 +1,17 @@
+# Secrets & environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.python-version
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
